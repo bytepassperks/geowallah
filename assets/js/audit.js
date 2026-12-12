@@ -64,23 +64,48 @@
     loading.scrollIntoView({ behavior: "smooth", block: "center" });
 
     try {
-      const res = await fetch(API + "/audit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-      const data = await res.json();
+      // Hard client-side ceiling so the spinner can never hang forever if the
+      // network stalls; the server also budgets itself under 60s.
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 55000);
+      let res;
+      try {
+        res = await fetch(API + "/audit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+          signal: ctrl.signal,
+        });
+      } finally {
+        clearTimeout(timer);
+      }
+      let data = null;
+      try { data = await res.json(); } catch (_) { data = null; }
       stopSteps();
       loading.hidden = true;
+      if (!res.ok && (!data || !data.ok)) {
+        if (res.status === 502 || res.status === 503 || res.status === 504) {
+          showError("Our scanner took too long to respond. Please try again in a moment — or request a free manual audit below.");
+        } else {
+          showError((data && typeof data.error === "string" && data.error)
+            ? data.error
+            : "Something went wrong on our side (HTTP " + res.status + "). Please try again or request a manual audit below.");
+        }
+        return;
+      }
       if (!data || !data.ok) {
-        showError(typeof data.error === "string" ? data.error : "We couldn't read that website.");
+        showError((data && typeof data.error === "string") ? data.error : "We couldn't read that website.");
         return;
       }
       render(data);
     } catch (err) {
       stopSteps();
       loading.hidden = true;
-      showError("Our scanner couldn't reach the site (it may block automated visits or be offline).");
+      if (err && err.name === "AbortError") {
+        showError("This is taking longer than usual. Please try again — or request a free manual audit below.");
+      } else {
+        showError("Our scanner couldn't reach the site (it may block automated visits or be offline). You can request a free manual audit below.");
+      }
     }
   });
 

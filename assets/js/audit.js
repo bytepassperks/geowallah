@@ -163,11 +163,19 @@
       fill.style.strokeDashoffset = C * (1 - d.overall_score / 100);
     });
     const dur = 1100, t0 = performance.now();
+    let done = false;
     (function tick(t) {
       const p = Math.min(1, (t - t0) / dur);
       scoreEl.textContent = Math.round(d.overall_score * (0.5 - Math.cos(Math.PI * p) / 2));
-      if (p < 1) requestAnimationFrame(tick); else scoreEl.textContent = d.overall_score;
+      if (p < 1) requestAnimationFrame(tick);
+      else { scoreEl.textContent = d.overall_score; done = true; }
     })(t0);
+    // Fallback: if requestAnimationFrame is throttled (background tab / headless),
+    // still show the real score and gauge instead of being stuck at 0.
+    setTimeout(() => {
+      if (!done) scoreEl.textContent = d.overall_score;
+      fill.style.strokeDashoffset = C * (1 - d.overall_score / 100);
+    }, dur + 350);
 
     // categories
     const cats = document.getElementById("arCats");

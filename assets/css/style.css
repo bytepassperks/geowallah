@@ -412,6 +412,13 @@ h3{font-size:1.4rem;letter-spacing:-.01em}
   animation:wabob 2.6s ease-in-out infinite}
 .wa-float svg{width:30px;height:30px}
 @media (max-width:600px){.wa-float{bottom:84px;right:16px}}
+.consent-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;background:#17150F;color:#F5F1E8;border:2px solid #2b281f;border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;box-shadow:0 12px 40px rgba(0,0,0,.35);font-size:.9rem;line-height:1.45;max-width:720px;margin:0 auto}
+.consent-banner p{margin:0;flex:1 1 260px}
+.consent-actions{display:flex;gap:8px;flex:none}
+.consent-banner button{font:inherit;font-weight:700;padding:9px 16px;border-radius:10px;cursor:pointer;border:2px solid #4a4538;background:transparent;color:#F5F1E8}
+.consent-banner .consent-accept{background:#0AA89A;border-color:#0AA89A;color:#06351b}
+.stat-note{font-size:.78rem;color:#8b857a;margin-top:10px;max-width:44ch}
+@media (max-width:600px){.consent-banner{left:10px;right:10px;bottom:10px}}
 @keyframes wabob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 
 /* ---------- scroll progress ---------- */

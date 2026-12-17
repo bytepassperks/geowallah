@@ -20,8 +20,10 @@
     entry_page: (location.pathname.split("/").pop() || "index.html")
   };
 
-  /* Standard Intercom loader (anonymous visitors). */
-  (function () {
+  /* Standard Intercom loader (anonymous visitors) — gated on consent. */
+  function boot() {
+    if (window.__geoIntercomBooted) return;
+    window.__geoIntercomBooted = true;
     var w = window; var ic = w.Intercom;
     if (typeof ic === "function") {
       ic("reattach_activator");
@@ -42,7 +44,13 @@
       else if (w.attachEvent) { w.attachEvent("onload", l); }
       else { w.addEventListener("load", l, false); }
     }
-  })();
+  }
+
+  function consentGiven() {
+    try { return localStorage.getItem("geo_consent") === "accepted"; } catch (e) { return false; }
+  }
+  if (consentGiven()) { boot(); }
+  document.addEventListener("geo-consent-accepted", boot);
 
   /* Helpers the rest of the site can call. */
   window.GEOwallahIntercom = {

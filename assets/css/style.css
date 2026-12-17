@@ -397,7 +397,7 @@ h3{font-size:1.4rem;letter-spacing:-.01em}
 .footer .brand{color:#fff}
 .footer .brand span b{color:var(--teal-bright)}
 .footer p{color:#b8b2a6;font-size:.92rem;margin-top:14px;max-width:36ch}
-.footer h4{font-family:var(--font-s);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#8b857a;margin-bottom:14px}
+.footer h4,.footer .foot-title{font-family:var(--font-s);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#8b857a;margin:0 0 14px;max-width:none}
 .footer .foot-grid a{display:block;color:#d8d2c6;font-size:.92rem;padding:5px 0}
 .footer .foot-grid a:hover{color:var(--teal-bright)}
 .socials{display:flex;gap:14px;margin-top:16px}
@@ -411,6 +411,7 @@ h3{font-size:1.4rem;letter-spacing:-.01em}
   border:2px solid var(--ink);display:grid;place-items:center;z-index:80;box-shadow:var(--shadow-sm);
   animation:wabob 2.6s ease-in-out infinite}
 .wa-float svg{width:30px;height:30px}
+@media (max-width:600px){.wa-float{bottom:84px;right:16px}}
 @keyframes wabob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 
 /* ---------- scroll progress ---------- */

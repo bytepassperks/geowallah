@@ -418,6 +418,9 @@ h3{font-size:1.4rem;letter-spacing:-.01em}
 .consent-banner button{font:inherit;font-weight:700;padding:9px 16px;border-radius:10px;cursor:pointer;border:2px solid #4a4538;background:transparent;color:#F5F1E8}
 .consent-banner .consent-accept{background:#0AA89A;border-color:#0AA89A;color:#06351b}
 .stat-note{font-size:.78rem;color:#8b857a;margin-top:10px;max-width:44ch}
+.af-examples{margin-top:10px;font-size:.85rem;color:#6b6459;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.af-examples .chip{font:inherit;font-size:.8rem;font-weight:600;padding:6px 12px;border:1.5px solid #d9d2c4;border-radius:999px;background:#fff;color:#3f3a31;cursor:pointer}
+.af-examples .chip:hover{border-color:#0AA89A;color:#0a7d72}
 @media (max-width:600px){.consent-banner{left:10px;right:10px;bottom:10px}}
 @keyframes wabob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 

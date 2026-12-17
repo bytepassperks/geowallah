@@ -117,6 +117,11 @@
         <label class="af-field"><span>Category <small>(optional)</small></span><input type="text" id="afCat" placeholder="e.g. pet boarding"></label>
       </div>
       <p class="af-hint">Tip: add your business name &amp; city for sharper, AI-personalised recommendations.</p>
+      <p class="af-examples">Try a real query:
+        <button type="button" class="chip" onclick="document.getElementById('afCity').value='Barrackpore';document.getElementById('afCat').value='pet boarding';document.getElementById('afUrl').focus()">best pet boarding in Barrackpore</button>
+        <button type="button" class="chip" onclick="document.getElementById('afCity').value='Sodepur';document.getElementById('afCat').value='dentist';document.getElementById('afUrl').focus()">top dentist in Sodepur</button>
+        <button type="button" class="chip" onclick="document.getElementById('afCity').value='Kolkata';document.getElementById('afCat').value='CA firm';document.getElementById('afUrl').focus()">best CA firm in Kolkata</button>
+      </p>
     </form>
 
     <!-- LOADING -->

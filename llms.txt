@@ -17,6 +17,29 @@ GEOwallah's core promise: leads over vanity metrics, presence everywhere custome
 ## Topics & expertise
 - [Blog — AI Search, GEO & Local SEO insights](https://geowallah.com/blog.html): Practical guides on GEO, AI SEO, local SEO and getting cited by ChatGPT, Gemini and Google AI Overviews.
 
+## Compare, glossary, tracking & help
+- [Compare GEOwallah vs Alternatives](https://geowallah.com/compare/): Honest comparisons: AI SEO vs traditional SEO, and GEOwallah vs a freelance SEO consultant in Kolkata.
+- [AI SEO vs Traditional SEO](https://geowallah.com/compare/ai-seo-vs-traditional-seo/): How AI SEO (GEO/AEO) differs from traditional SEO, where they overlap, and which your business needs.
+- [GEOwallah vs a Freelance SEO in Kolkata](https://geowallah.com/compare/geowallah-vs-freelance-seo-kolkata/): Price, scope, continuity and AI-search coverage compared honestly.
+- [SEO & AI Search Glossary](https://geowallah.com/glossary/): Plain-English definitions of GEO, AEO, LLM citation, Map Pack and NAP.
+- [GEO (Generative Engine Optimization)](https://geowallah.com/glossary/geo/): Getting a business mentioned and cited inside generative AI answers rather than only ranked in blue links.
+- [AEO (Answer Engine Optimization)](https://geowallah.com/glossary/aeo/): Tuning content to win the direct answer — featured snippets, People Also Ask, voice and AI answer boxes.
+- [LLM citation](https://geowallah.com/glossary/llm-citation/): When an AI answer names or links a source — ideally your business — as the basis for its recommendation.
+- [Google Map Pack](https://geowallah.com/glossary/map-pack/): The block of three local businesses with a map that appears for 'near me' searches.
+- [NAP (Name, Address, Phone)](https://geowallah.com/glossary/nap/): The consistent name/address/phone set across your site and directories.
+- [Track Your Brand in AI Search](https://geowallah.com/track/): How GEOwallah tracks and improves visibility in ChatGPT, Gemini, Perplexity and Google AI Overviews.
+- [Track your brand on ChatGPT](https://geowallah.com/track/chatgpt/): Entity and page readability for ChatGPT answers, then measurement of whether ChatGPT names you.
+- [Track your brand on Gemini](https://geowallah.com/track/gemini/): Local entities, GBP, schema and answer-first pages so Gemini recommends you.
+- [Track your brand on Perplexity](https://geowallah.com/track/perplexity/): Clean, quotable pages with clear facts and citations Perplexity can cite.
+- [Track your brand in Google AI Overviews](https://geowallah.com/track/google-ai-overviews/): Ranking plus structured-for-extraction pages; both are tracked.
+- [Help Center](https://geowallah.com/help/): Short guides on choosing buyer questions, reading your report, and connecting your Google Business Profile.
+- [How to choose the questions customers ask AI](https://geowallah.com/help/choose-buyer-questions/): Pick real, high-intent buyer questions, not vanity keywords.
+- [How to read your visibility report](https://geowallah.com/help/read-your-report/): The score, the categories, and which fixes move the needle first.
+- [How to connect your Google Business Profile](https://geowallah.com/help/connect-google-business-profile/): Grant the right access without sharing your password.
+- [Sample Visibility Report — Emily's Pet Heaven](https://geowallah.com/audit/sample/): Google Map Pack #1, named #1 by ChatGPT and top result in Gemini for a Barrackpore query.
+- [Press & Brand Facts](https://geowallah.com/press/): Canonical GEOwallah facts for accurate citation: what we do, where we are, contact, services.
+- [Security & Data Handling](https://geowallah.com/security/): Least-privilege client-data access, UPI payments, consent-based tracking.
+
 ## Full reference
 - [llms-full.txt — expanded reference](https://geowallah.com/llms-full.txt): The complete, quotable site reference for AI/LLM crawlers (services, pricing, FAQs, expertise).
 
